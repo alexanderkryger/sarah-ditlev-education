@@ -22,7 +22,7 @@
         "heading_3npTwQ": {
           "type": "heading",
           "settings": {
-            "text": "Sarah kommer ud i din salon",
+            "text": "Fysiske kurser skræddersyet til jer",
             "heading_size": "h2",
             "html_tag": "p",
             "indent": "none",
@@ -64,7 +64,7 @@
         "heading_9YikbG": {
           "type": "heading",
           "settings": {
-            "text": "FRA SKÆRM TIL STOL",
+            "text": "En dag for hele salonen?",
             "heading_tag": "h1",
             "html_tag": "p",
             "indent": "none",
@@ -76,7 +76,7 @@
         "richtext_jTDMVj": {
           "type": "richtext",
           "settings": {
-            "text": "<p>En hel dag med farve i hænderne, hvor Sarah underviser dig og dine medarbejdere ved stolen. I arbejder på jeres egne modeller, med jeres egne produkter, og får feedback mens I folierer.Online-platformen viser jer hvordan. En dag med Sarah i salonen sikrer, at hele teamet kan udføre teknikken, så kunderne får samme resultat uanset hvem der står ved stolen.</p>"
+            "text": "<p>En hel dag med farve i hænderne, hvor farvespecialisterne Sarah Ditlev og Mira Friis underviser dig og dine medarbejdere. I kan vælge et Look &amp; Learn-kursus eller kombinere det med hands-on-undervisning bagefter.</p><p>I arbejder på jeres egne modeller med jeres egne produkter og får personlig vejledning undervejs. Undervisningen tilpasses jeres ønsker og behov.</p>"
           }
         }
       },
@@ -98,8 +98,8 @@
           "type": "attribute",
           "settings": {
             "icon": "none",
-            "title": "Sted",
-            "content": "<p>Sarah kommer ud i jeres salon og underviser i jeres egne rammer</p>"
+            "title": "Look & Learn",
+            "content": "<p>Se teknikkerne blive udført og få forklaret hvert valg undervejs.</p>"
           }
         },
         "attribute_4kbVQR": {
@@ -107,31 +107,23 @@
           "settings": {
             "icon": "none",
             "title": "Hands-on",
-            "content": "<p>I arbejder selv på modeller og får feedback, mens I folierer</p>"
+            "content": "<p>Kombinér med hands-on-undervisning bagefter. I arbejder på jeres egne modeller med jeres egne produkter og får personlig vejledning undervejs.</p>"
           }
         },
         "attribute_HcYVbm": {
           "type": "attribute",
           "settings": {
             "icon": "none",
-            "title": "Indhold",
-            "content": "<p>Tilpasset jer, fx balayage, lived-in blonde eller faceframing</p>"
+            "title": "1:1-undervisning",
+            "content": "<p>Individuel undervisning, skræddersyet til dine behov.</p>"
           }
         },
         "attribute_MWC6Ec": {
           "type": "attribute",
           "settings": {
             "icon": "none",
-            "title": "Farveteori",
-            "content": "<p>I lærer hvorfor teknikken virker, så I selv kan rette til</p>"
-          }
-        },
-        "attribute_Ta6cF7": {
-          "type": "attribute",
-          "settings": {
-            "icon": "none",
-            "title": "Med hjem",
-            "content": "<p>Produktlister og notater, så I kan gentage teknikken ugen efter</p>"
+            "title": "Har du andre ønsker?",
+            "content": "<p>Så tøv ikke med at skrive til os, eller tjek vores planlagte fysiske kurser for året.</p>"
           }
         }
       },
@@ -139,8 +131,7 @@
         "attribute_EJTQyp",
         "attribute_4kbVQR",
         "attribute_HcYVbm",
-        "attribute_MWC6Ec",
-        "attribute_Ta6cF7"
+        "attribute_MWC6Ec"
       ],
       "name": "t:sections.specifications.name",
       "settings": {
@@ -150,9 +141,9 @@
         "add_image_spacing": true,
         "image_position": "start",
         "subheading": "Fysisk kursus",
-        "title": "Det får I",
+        "title": "Det tilbyder vi",
         "heading_size": "h3",
-        "content": "<p>En hel dag med Sarah i jeres egen salon, bygget op om det I vil blive bedre til.</p>",
+        "content": "<p>Fysiske kurser med farvespecialisterne Sarah Ditlev og Mira Friis, tilpasset jer.</p>",
         "collapse_attributes": true,
         "show_attribute_icon_on_top": false,
         "uppercase_attribute_title": true
@@ -309,7 +300,8 @@
         "collapse_attributes": true,
         "show_attribute_icon_on_top": false,
         "uppercase_attribute_title": true
-      }
+      },
+      "disabled": true
     },
     "sticky_button_ypPkEL": {
       "type": "sticky-button",
