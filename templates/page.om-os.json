@@ -4,10 +4,10 @@
     "slideshow_k4FWzT",
     "image_with_text_overlay_bXbybg",
     "text_with_media_iPaM8q",
-    "text_with_media_undv01",
+    "text_with_fixed_bg_undv01",
     "text_with_media_bgDTL7",
     "steps_f7xCfd",
-    "rich_text_afslut01"
+    "reading_text_citat01"
   ],
   "sections": {
     "image_with_text_overlay_bXbybg": {
@@ -212,7 +212,7 @@
         "add_vertical_spacing": true,
         "color_scheme": "scheme-5",
         "columns_desktop": 3,
-        "content": "",
+        "content": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>",
         "heading_tag": "h4",
         "show_card_border": true,
         "show_numbers": false,
@@ -243,7 +243,7 @@
         "richtext_39WKtk": {
           "settings": {
             "position": "middle_left",
-            "text": "<p>Mit mål er at gøre det nemmere end nogensinde at udvikle dig fagligt. Du lærer at forme smukke farver med mening og får ro i maven, når du skal vælge den rette teknik og blande en farveformel, der hjælper dig med at skabe det drømmeresultat, du ønsker, uden at overarbejde.</p>"
+            "text": "<p>Mit mål er at gøre det nemmere end nogensinde at udvikle dig fagligt. Du lærer at forme smukke farver med mening og får ro i maven, når du skal vælge den rette teknik og blande en farveformel, der hjælper dig med at skabe det drømmeresultat, du ønsker, uden at overarbejde.</p><p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p>"
           },
           "type": "richtext"
         },
@@ -261,7 +261,7 @@
         "autoplay_video": true,
         "color_scheme": "scheme-1",
         "content_percentage_width": 50,
-        "content_position": "start",
+        "content_position": "end",
         "overlay_color": "#000000",
         "overlay_opacity": 20,
         "primary_image": "shopify://shop_images/sarah_ditliv_om_os_1_1.png",
@@ -325,88 +325,60 @@
       },
       "type": "text-with-media"
     },
-    "text_with_media_undv01": {
-      "block_order": [
-        "subheading_undv01",
-        "heading_undv01",
-        "richtext_undv01"
-      ],
-      "blocks": {
-        "heading_undv01": {
-          "settings": {
-            "heading_tag": "h3",
-            "highlight_accent_color": "",
-            "highlight_effect": "default",
-            "highlight_text_color": "",
-            "position": "middle_left",
-            "text": "Online og ved stolen"
-          },
-          "type": "heading"
-        },
-        "richtext_undv01": {
-          "settings": {
-            "position": "middle_left",
-            "text": "<p>Jeg har længe tænkt over, hvordan det kan blive lettere at få ny læring ind i en travl hverdag. Det kan være svært at finde tid til at hive en hel dag ud af kalenderen, og derfor fik jeg idéen til en online undervisningsplatform, hvor du kan lære, når og hvor det passer dig.</p><p>Undervisningen er filmet, så du får følelsen af at være med på et fysisk kursus – men med friheden til at spole frem og tilbage, dele indholdet op i mindre bidder og se det, når du har et hul i kalenderen eller slapper af derhjemme.</p><p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p><p>Jeg elsker også de fysiske kurser. Det giver noget særligt at komme ud af salonen, møde frisører fra andre steder og mærke energien i et rum fyldt med inspiration. For mig er kombinationen af online læring og fysiske kurser den bedste måde at udvikle sig på.</p>"
-          },
-          "type": "richtext"
-        },
-        "subheading_undv01": {
-          "settings": {
-            "position": "middle_left",
-            "text": "Undervisningen"
-          },
-          "type": "subheading"
-        }
-      },
-      "name": "t:sections.text_with_media.name",
+    "text_with_fixed_bg_undv01": {
+      "type": "text-with-fixed-background",
+      "name": "t:sections.text_with_fixed_background.name",
       "settings": {
-        "add_media_spacing": true,
-        "autoplay_video": true,
-        "color_scheme": "scheme-1",
-        "content_percentage_width": 50,
-        "content_position": "end",
+        "color_scheme": "scheme-3",
+        "image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
         "overlay_color": "#000000",
-        "overlay_opacity": 20,
-        "primary_image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
-        "secondary_media_alignment": "place-self-center",
-        "secondary_media_mobile_width": 60,
-        "secondary_media_shape": "none",
-        "secondary_media_width": 60,
-        "show_secondary_media_on_mobile": true
+        "overlay_opacity": 30
       },
-      "type": "text-with-media"
-    },
-    "rich_text_afslut01": {
-      "type": "rich-text",
-      "name": "t:sections.rich_text.name",
       "blocks": {
-        "richtext_afslut01": {
-          "type": "richtext",
+        "title_undv01": {
+          "type": "title",
           "settings": {
-            "text": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>"
-          }
-        },
-        "heading_afslut01": {
-          "type": "heading",
-          "settings": {
-            "text": "“Når du bliver ved med at udvikle dig, bliver mulighederne ved med at vokse.”",
-            "heading_tag": "h3",
-            "html_tag": "p",
-            "indent": "none",
-            "highlight_effect": "default",
+            "content_position": "md:place-self-start",
+            "subheading": "Undervisningen",
+            "title": "Online og ved stolen",
+            "heading_tag": "h2",
+            "highlight_effect": "none",
             "highlight_accent_color": "",
             "highlight_text_color": ""
           }
+        },
+        "content_undv01": {
+          "type": "content",
+          "settings": {
+            "color_scheme": "scheme-1",
+            "content_position": "md:place-self-end",
+            "title": "Lær, når det passer dig – og mød mig ved stolen",
+            "content": "<p>Jeg har længe tænkt over, hvordan det kan blive lettere at få ny læring ind i en travl hverdag. Det kan være svært at finde tid til at hive en hel dag ud af kalenderen, og derfor fik jeg idéen til en online undervisningsplatform, hvor du kan lære, når og hvor det passer dig.</p><p>Undervisningen er filmet, så du får følelsen af at være med på et fysisk kursus – men med friheden til at spole frem og tilbage, dele indholdet op i mindre bidder og se det, når du har et hul i kalenderen eller slapper af derhjemme.</p><p>Jeg elsker også de fysiske kurser. Det giver noget særligt at komme ud af salonen, møde frisører fra andre steder og mærke energien i et rum fyldt med inspiration. For mig er kombinationen af online læring og fysiske kurser den bedste måde at udvikle sig på.</p>",
+            "indent_heading": false
+          }
         }
       },
       "block_order": [
-        "richtext_afslut01",
-        "heading_afslut01"
-      ],
+        "title_undv01",
+        "content_undv01"
+      ]
+    },
+    "reading_text_citat01": {
+      "type": "reading-text",
+      "name": "t:sections.reading_text.name",
       "settings": {
-        "color_scheme": "",
-        "content_width": "md",
-        "text_alignment": "center"
+        "color_scheme": "scheme-4",
+        "subheading": "Sarah Ditlev",
+        "content": "“Når du bliver ved med at udvikle dig, bliver mulighederne ved med at vokse.”",
+        "heading_tag": "display-m",
+        "mobile_text_position": "place-self-center",
+        "desktop_text_position": "sm:place-self-center",
+        "content_width": "lg",
+        "reading_speed": "1.5",
+        "separate_button": false,
+        "text_opacity": 20,
+        "overlay_color": "#000000",
+        "overlay_opacity": 20
       }
     }
   }
