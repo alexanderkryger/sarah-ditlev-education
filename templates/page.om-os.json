@@ -6,334 +6,211 @@
     "text_with_media_iPaM8q",
     "text_with_fixed_bg_undv01",
     "text_with_media_bgDTL7",
-    "steps_f7xCfd",
-    "reading_text_citat01"
+    "steps_f7xCfd"
   ],
   "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "show_title": true,
+        "content_width": "md"
+      }
+    },
+    "slideshow_k4FWzT": {
+      "type": "slideshow",
+      "blocks": {
+        "slideshow_triple_image_slide_gKpBC3": {
+          "type": "_slideshow-triple-image-slide",
+          "name": "t:sections.slideshow.blocks.triple_image.name",
+          "settings": {
+            "color_scheme": "",
+            "image_1": "shopify://shop_images/IMG_4066.jpg",
+            "image_3": "shopify://shop_images/IMG_2894.heic",
+            "gap": "none",
+            "mobile_image_source": "1",
+            "slide_link": "",
+            "content_max_width": 1000,
+            "mobile_content_position": "place-self-center",
+            "desktop_content_position": "sm:place-self-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20
+          },
+          "blocks": {
+            "subheading_MkWx9C": {
+              "type": "subheading",
+              "settings": {
+                "text": "OM SARAH DITLEV"
+              },
+              "blocks": {}
+            },
+            "heading_njXEk3": {
+              "type": "heading",
+              "settings": {
+                "text": "Frisør, farvespecialist og underviser",
+                "heading_size": "h2",
+                "html_tag": "p",
+                "indent": "none",
+                "highlight_effect": "default",
+                "highlight_accent_color": "",
+                "highlight_text_color": ""
+              },
+              "blocks": {}
+            },
+            "rich_text_neq749": {
+              "type": "rich-text",
+              "name": "t:blocks.rich_text.name",
+              "settings": {
+                "text": "<p>Jeg lærer frisører at forme farver og tænke mere strategisk – med teknikker og teori, de kan bruge allerede mandag morgen.</p>",
+                "content_width": "sm"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_MkWx9C",
+            "heading_njXEk3",
+            "rich_text_neq749"
+          ]
+        },
+        "slideshow-controls": {
+          "type": "_slideshow-controls",
+          "static": true,
+          "settings": {
+            "controls_style": "line",
+            "controls_color": "#ffffff"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "slideshow_triple_image_slide_gKpBC3"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "allow_transparent_header": true,
+        "image_size": "auto",
+        "transition_type": "curtain",
+        "autoplay": true,
+        "pause_auto_rotate_on_hover": false,
+        "cycle_speed": 6,
+        "background": "#5b4f47"
+      }
+    },
     "image_with_text_overlay_bXbybg": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_WMNkXA": {
+          "type": "subheading",
+          "settings": {
+            "text": "OM SARAH"
+          },
+          "blocks": {}
+        },
+        "heading_YUNUJQ": {
+          "type": "heading",
+          "settings": {
+            "text": "Frisør, farvespecialist og underviser",
+            "heading_size": "h2",
+            "html_tag": "p",
+            "indent": "none",
+            "highlight_effect": "default",
+            "highlight_accent_color": "",
+            "highlight_text_color": ""
+          },
+          "blocks": {}
+        },
+        "rich_text_KUpdbD": {
+          "type": "rich-text",
+          "name": "t:blocks.rich_text.name",
+          "settings": {
+            "text": "<p>Jeg lærer frisører at skabe farver, der holder, med teknikker de kan bruge mandag morgen.</p>",
+            "content_width": "sm"
+          },
+          "blocks": {}
+        }
+      },
       "block_order": [
         "subheading_WMNkXA",
         "heading_YUNUJQ",
         "rich_text_KUpdbD"
       ],
-      "blocks": {
-        "heading_YUNUJQ": {
-          "blocks": {},
-          "settings": {
-            "heading_size": "h2",
-            "highlight_accent_color": "",
-            "highlight_effect": "default",
-            "highlight_text_color": "",
-            "html_tag": "p",
-            "indent": "none",
-            "text": "Frisør, farvespecialist og underviser"
-          },
-          "type": "heading"
-        },
-        "rich_text_KUpdbD": {
-          "blocks": {},
-          "name": "t:blocks.rich_text.name",
-          "settings": {
-            "content_width": "sm",
-            "text": "<p>Jeg lærer frisører at skabe farver, der holder, med teknikker de kan bruge mandag morgen.</p>"
-          },
-          "type": "rich-text"
-        },
-        "subheading_WMNkXA": {
-          "blocks": {},
-          "settings": {
-            "text": "OM SARAH"
-          },
-          "type": "subheading"
-        }
-      },
       "disabled": true,
       "name": "t:sections.image_with_text_overlay.name",
       "settings": {
-        "allow_transparent_header": true,
         "color_scheme": "",
+        "allow_transparent_header": true,
+        "image_size": "auto",
+        "image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
+        "mobile_image": "shopify://shop_images/sarah_ditliv_om_os_9_16.png",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "enable_sticky_content": false,
         "content_width": "sm",
         "desktop_text_position": "sm:place-self-center",
-        "enable_sticky_content": false,
-        "image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
-        "image_size": "auto",
-        "mobile_image": "shopify://shop_images/sarah_ditliv_om_os_9_16.png",
         "mobile_text_position": "place-self-center",
-        "overlay_color": "#000000",
-        "overlay_opacity": 20,
-        "scroll_indicator_color_scheme": "",
-        "scroll_indicator_hide_mobile": false,
-        "scroll_indicator_offset": 50,
-        "scroll_indicator_size": 110,
+        "show_scroll_indicator": false,
         "scroll_indicator_text": "Scroll ned",
-        "show_scroll_indicator": false
-      },
-      "type": "image-with-text-overlay"
-    },
-    "main": {
-      "disabled": true,
-      "settings": {
-        "color_scheme": "",
-        "content_width": "md",
-        "show_title": true
-      },
-      "type": "main-page"
-    },
-    "slideshow_k4FWzT": {
-      "block_order": [
-        "slideshow_triple_image_slide_gKpBC3"
-      ],
-      "blocks": {
-        "slideshow-controls": {
-          "blocks": {},
-          "settings": {
-            "controls_color": "#ffffff",
-            "controls_style": "line"
-          },
-          "static": true,
-          "type": "_slideshow-controls"
-        },
-        "slideshow_triple_image_slide_gKpBC3": {
-          "block_order": [
-            "subheading_MkWx9C",
-            "heading_njXEk3",
-            "rich_text_neq749"
-          ],
-          "blocks": {
-            "heading_njXEk3": {
-              "blocks": {},
-              "settings": {
-                "heading_size": "h2",
-                "highlight_accent_color": "",
-                "highlight_effect": "default",
-                "highlight_text_color": "",
-                "html_tag": "p",
-                "indent": "none",
-                "text": "Frisør, farvespecialist og underviser"
-              },
-              "type": "heading"
-            },
-            "rich_text_neq749": {
-              "blocks": {},
-              "name": "t:blocks.rich_text.name",
-              "settings": {
-                "content_width": "sm",
-                "text": "<p>Jeg lærer frisører at forme farver og tænke mere strategisk – med teknikker og teori, de kan bruge allerede mandag morgen.</p>"
-              },
-              "type": "rich-text"
-            },
-            "subheading_MkWx9C": {
-              "blocks": {},
-              "settings": {
-                "text": "OM SARAH DITLEV"
-              },
-              "type": "subheading"
-            }
-          },
-          "name": "t:sections.slideshow.blocks.triple_image.name",
-          "settings": {
-            "color_scheme": "",
-            "content_max_width": 1000,
-            "desktop_content_position": "sm:place-self-center",
-            "gap": "none",
-            "image_1": "shopify://shop_images/IMG_4066.jpg",
-            "image_3": "shopify://shop_images/IMG_2894.heic",
-            "mobile_content_position": "place-self-center",
-            "mobile_image_source": "1",
-            "overlay_color": "#000000",
-            "overlay_opacity": 20,
-            "slide_link": ""
-          },
-          "type": "_slideshow-triple-image-slide"
-        }
-      },
-      "name": "t:sections.slideshow.name",
-      "settings": {
-        "allow_transparent_header": true,
-        "autoplay": true,
-        "background": "#5B4F47",
-        "cycle_speed": 6,
-        "image_size": "auto",
-        "pause_auto_rotate_on_hover": false,
-        "transition_type": "curtain"
-      },
-      "type": "slideshow"
-    },
-    "steps_f7xCfd": {
-      "block_order": [
-        "step_qnBiEc",
-        "step_rUMdVP",
-        "step_JtMibp"
-      ],
-      "blocks": {
-        "step_JtMibp": {
-          "settings": {
-            "button_link": "",
-            "button_open_in_new_tab": false,
-            "button_style": "outline",
-            "button_text": "",
-            "heading": "Nysgerrighed holder os skarpe og motiverede",
-            "heading_size": "h6",
-            "image_width": 48,
-            "text": "<p>Når vi bliver ved med at lære nyt, udvikler vi os og mindsker risikoen for at brænde ud.</p>"
-          },
-          "type": "step"
-        },
-        "step_qnBiEc": {
-          "settings": {
-            "button_link": "",
-            "button_open_in_new_tab": false,
-            "button_style": "outline",
-            "button_text": "",
-            "heading": "Forstå teknikken – ikke bare kopier den",
-            "heading_size": "h6",
-            "image_width": 48,
-            "text": "<p>Når du forstår hvorfor, kan du tilpasse teknikkerne til hver enkelt kunde.</p>"
-          },
-          "type": "step"
-        },
-        "step_rUMdVP": {
-          "settings": {
-            "button_link": "",
-            "button_open_in_new_tab": false,
-            "button_style": "outline",
-            "button_text": "",
-            "heading": "Farve handler om mere end en opskrift",
-            "heading_size": "h6",
-            "image_width": 48,
-            "text": "<p>Når du forstår teorien bag, kan du træffe sikre valg og skabe farver, der passer til den enkelte kunde.</p>"
-          },
-          "type": "step"
-        }
-      },
-      "name": "Steps",
-      "settings": {
-        "add_horizontal_spacing": true,
-        "add_vertical_spacing": true,
-        "color_scheme": "scheme-5",
-        "columns_desktop": 3,
-        "content": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>",
-        "heading_tag": "h4",
-        "show_card_border": true,
-        "show_numbers": false,
-        "subheading": "",
-        "text_alignment": "left",
-        "title": "Det tror jeg på"
-      },
-      "type": "steps"
-    },
-    "text_with_media_bgDTL7": {
-      "block_order": [
-        "subheading_79Bz6K",
-        "heading_M4cBLQ",
-        "richtext_39WKtk"
-      ],
-      "blocks": {
-        "heading_M4cBLQ": {
-          "settings": {
-            "heading_tag": "h3",
-            "highlight_accent_color": "",
-            "highlight_effect": "default",
-            "highlight_text_color": "",
-            "position": "middle_left",
-            "text": "Aldrig har det været nemmere og tryggere at udvikle dig"
-          },
-          "type": "heading"
-        },
-        "richtext_39WKtk": {
-          "settings": {
-            "position": "middle_left",
-            "text": "<p>Mit mål er at gøre det nemmere end nogensinde at udvikle dig fagligt. Du lærer at forme smukke farver med mening og får ro i maven, når du skal vælge den rette teknik og blande en farveformel, der hjælper dig med at skabe det drømmeresultat, du ønsker, uden at overarbejde.</p><p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p>"
-          },
-          "type": "richtext"
-        },
-        "subheading_79Bz6K": {
-          "settings": {
-            "position": "middle_left",
-            "text": "Mit mål"
-          },
-          "type": "subheading"
-        }
-      },
-      "name": "t:sections.text_with_media.name",
-      "settings": {
-        "add_media_spacing": true,
-        "autoplay_video": true,
-        "color_scheme": "scheme-1",
-        "content_percentage_width": 50,
-        "content_position": "end",
-        "overlay_color": "#000000",
-        "overlay_opacity": 20,
-        "primary_image": "shopify://shop_images/sarah_ditliv_om_os_1_1.png",
-        "secondary_media_alignment": "place-self-center",
-        "secondary_media_mobile_width": 60,
-        "secondary_media_shape": "none",
-        "secondary_media_width": 60,
-        "secondary_video": "shopify://files/videos/menu_om_os.mp4",
-        "show_secondary_media_on_mobile": true
-      },
-      "type": "text-with-media"
+        "scroll_indicator_color_scheme": "",
+        "scroll_indicator_size": 110,
+        "scroll_indicator_offset": 50,
+        "scroll_indicator_hide_mobile": false
+      }
     },
     "text_with_media_iPaM8q": {
+      "type": "text-with-media",
+      "blocks": {
+        "subheading_4bwnUC": {
+          "type": "subheading",
+          "settings": {
+            "text": "Om Sarah",
+            "position": "middle_left"
+          }
+        },
+        "heading_gbE7HM": {
+          "type": "heading",
+          "settings": {
+            "text": "17 år i frisørbranchen",
+            "heading_tag": "h3",
+            "position": "middle_left",
+            "highlight_effect": "default",
+            "highlight_accent_color": "",
+            "highlight_text_color": ""
+          }
+        },
+        "richtext_LNUNJa": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>Jeg hedder Sarah Ditlev, og til daglig driver jeg Sarah Ditlev Studio sammen med fire fantastiske piger. Jeg har arbejdet i frisørbranchen i 17 år og har gennem de seneste mange år specialiseret mig i farvebehandlinger primært udenlandsk. De seneste år har jeg også undervist andre frisører.</p><p>Jeg elsker at udvikle mig, fordybe mig i farver og finde nye måder at skabe endnu bedre resultater på – samtidig med at vi optimerer vores arbejde. Moden ændrer sig hurtigt, og sociale medier betyder, at kunderne hele tiden bliver inspireret og stiller nye krav. Derfor er det vigtigt, at vi som frisører bliver ved med at udvikle os og holde os fagligt skarpe. Og det synes jeg heldigvis også er noget af det sjove ved vores fag.</p>",
+            "position": "middle_left"
+          }
+        }
+      },
       "block_order": [
         "subheading_4bwnUC",
         "heading_gbE7HM",
         "richtext_LNUNJa"
       ],
-      "blocks": {
-        "heading_gbE7HM": {
-          "settings": {
-            "heading_tag": "h3",
-            "highlight_accent_color": "",
-            "highlight_effect": "default",
-            "highlight_text_color": "",
-            "position": "middle_left",
-            "text": "17 år i frisørbranchen"
-          },
-          "type": "heading"
-        },
-        "richtext_LNUNJa": {
-          "settings": {
-            "position": "middle_left",
-            "text": "<p>Jeg hedder Sarah Ditlev, og til daglig driver jeg Sarah Ditlev Studio sammen med fire fantastiske piger. Jeg har arbejdet i frisørbranchen i 17 år og har gennem de seneste mange år specialiseret mig i farvebehandlinger primært udenlandsk. De seneste år har jeg også undervist andre frisører.</p><p>Jeg elsker at udvikle mig, fordybe mig i farver og finde nye måder at skabe endnu bedre resultater på – samtidig med at vi optimerer vores arbejde. Moden ændrer sig hurtigt, og sociale medier betyder, at kunderne hele tiden bliver inspireret og stiller nye krav. Derfor er det vigtigt, at vi som frisører bliver ved med at udvikle os og holde os fagligt skarpe. Og det synes jeg heldigvis også er noget af det sjove ved vores fag.</p>"
-          },
-          "type": "richtext"
-        },
-        "subheading_4bwnUC": {
-          "settings": {
-            "position": "middle_left",
-            "text": "Om Sarah"
-          },
-          "type": "subheading"
-        }
-      },
       "name": "t:sections.text_with_media.name",
       "settings": {
-        "add_media_spacing": true,
-        "autoplay_video": true,
         "color_scheme": "scheme-1",
-        "content_percentage_width": 50,
         "content_position": "start",
+        "content_percentage_width": 50,
         "overlay_color": "#000000",
         "overlay_opacity": 20,
+        "add_media_spacing": true,
+        "autoplay_video": true,
         "primary_image": "shopify://shop_images/sarah-ditlev-kursus.png",
-        "secondary_media_alignment": "place-self-center",
-        "secondary_media_mobile_width": 60,
-        "secondary_media_shape": "none",
         "secondary_media_width": 60,
-        "show_secondary_media_on_mobile": true
-      },
-      "type": "text-with-media"
+        "secondary_media_mobile_width": 60,
+        "show_secondary_media_on_mobile": true,
+        "secondary_media_alignment": "place-self-center",
+        "secondary_media_shape": "none"
+      }
     },
     "text_with_fixed_bg_undv01": {
       "type": "text-with-fixed-background",
-      "name": "t:sections.text_with_fixed_background.name",
-      "settings": {
-        "color_scheme": "scheme-3",
-        "image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
-        "overlay_color": "#000000",
-        "overlay_opacity": 30
-      },
       "blocks": {
         "title_undv01": {
           "type": "title",
@@ -361,24 +238,128 @@
       "block_order": [
         "title_undv01",
         "content_undv01"
-      ]
-    },
-    "reading_text_citat01": {
-      "type": "reading-text",
-      "name": "t:sections.reading_text.name",
+      ],
+      "name": "t:sections.text_with_fixed_background.name",
       "settings": {
-        "color_scheme": "scheme-4",
-        "subheading": "Sarah Ditlev",
-        "content": "“Når du bliver ved med at udvikle dig, bliver mulighederne ved med at vokse.”",
-        "heading_tag": "display-m",
-        "mobile_text_position": "place-self-center",
-        "desktop_text_position": "sm:place-self-center",
-        "content_width": "lg",
-        "reading_speed": "1.5",
-        "separate_button": false,
-        "text_opacity": 20,
+        "color_scheme": "scheme-3",
+        "image": "shopify://shop_images/sarah_ditliv_kursus_16_9.png",
         "overlay_color": "#000000",
-        "overlay_opacity": 20
+        "overlay_opacity": 30
+      }
+    },
+    "text_with_media_bgDTL7": {
+      "type": "text-with-media",
+      "blocks": {
+        "subheading_79Bz6K": {
+          "type": "subheading",
+          "settings": {
+            "text": "Mit mål",
+            "position": "middle_left"
+          }
+        },
+        "heading_M4cBLQ": {
+          "type": "heading",
+          "settings": {
+            "text": "Aldrig har det været nemmere og tryggere at udvikle dig",
+            "heading_tag": "h3",
+            "position": "middle_left",
+            "highlight_effect": "default",
+            "highlight_accent_color": "",
+            "highlight_text_color": ""
+          }
+        },
+        "richtext_39WKtk": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>Mit mål er at gøre det nemmere end nogensinde at udvikle dig fagligt. Du lærer at forme smukke farver med mening og får ro i maven, når du skal vælge den rette teknik og blande en farveformel, der hjælper dig med at skabe det drømmeresultat, du ønsker, uden at overarbejde.</p><p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p>",
+            "position": "middle_left"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_79Bz6K",
+        "heading_M4cBLQ",
+        "richtext_39WKtk"
+      ],
+      "name": "t:sections.text_with_media.name",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "content_position": "end",
+        "content_percentage_width": 50,
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "add_media_spacing": true,
+        "autoplay_video": true,
+        "primary_image": "shopify://shop_images/om-os-billede.png",
+        "secondary_video": "shopify://files/videos/menu_om_os.mp4",
+        "secondary_media_width": 60,
+        "secondary_media_mobile_width": 60,
+        "show_secondary_media_on_mobile": true,
+        "secondary_media_alignment": "place-self-center",
+        "secondary_media_shape": "none"
+      }
+    },
+    "steps_f7xCfd": {
+      "type": "steps",
+      "blocks": {
+        "step_qnBiEc": {
+          "type": "step",
+          "settings": {
+            "image_width": 48,
+            "heading": "Forstå teknikken – ikke bare kopier den",
+            "heading_size": "h6",
+            "text": "<p>Når du forstår hvorfor, kan du tilpasse teknikkerne til hver enkelt kunde.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "outline",
+            "button_open_in_new_tab": false
+          }
+        },
+        "step_rUMdVP": {
+          "type": "step",
+          "settings": {
+            "image_width": 48,
+            "heading": "Farve handler om mere end en opskrift",
+            "heading_size": "h6",
+            "text": "<p>Når du forstår teorien bag, kan du træffe sikre valg og skabe farver, der passer til den enkelte kunde.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "outline",
+            "button_open_in_new_tab": false
+          }
+        },
+        "step_JtMibp": {
+          "type": "step",
+          "settings": {
+            "image_width": 48,
+            "heading": "Nysgerrighed holder os skarpe og motiverede",
+            "heading_size": "h6",
+            "text": "<p>Når vi bliver ved med at lære nyt, udvikler vi os og mindsker risikoen for at brænde ud.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "outline",
+            "button_open_in_new_tab": false
+          }
+        }
+      },
+      "block_order": [
+        "step_qnBiEc",
+        "step_rUMdVP",
+        "step_JtMibp"
+      ],
+      "name": "Steps",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "subheading": "",
+        "title": "Det tror jeg på",
+        "heading_tag": "h4",
+        "content": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>",
+        "text_alignment": "left",
+        "columns_desktop": 3,
+        "show_numbers": false,
+        "show_card_border": true,
+        "add_vertical_spacing": true,
+        "add_horizontal_spacing": true
       }
     }
   }
