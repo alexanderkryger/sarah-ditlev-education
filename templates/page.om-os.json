@@ -116,7 +116,7 @@
               "name": "t:blocks.rich_text.name",
               "settings": {
                 "content_width": "sm",
-                "text": "<p>“Når du bliver ved med at udvikle dig, bliver mulighederne ved med at vokse.”</p>"
+                "text": "<p>Jeg lærer frisører at forme farver og tænke mere strategisk – med teknikker og teori, de kan bruge allerede mandag morgen.</p>"
               },
               "type": "rich-text"
             },
