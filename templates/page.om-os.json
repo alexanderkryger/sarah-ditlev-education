@@ -1,1 +1,327 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"color_scheme":"","show_title":true,"content_width":"md"}},"image_with_text_overlay_bXbybg":{"type":"image-with-text-overlay","blocks":{"subheading_WMNkXA":{"type":"subheading","settings":{"text":"OM SARAH"},"blocks":{}},"heading_YUNUJQ":{"type":"heading","settings":{"text":"Frisør, farvespecialist og underviser","heading_size":"h2","html_tag":"p","indent":"none","highlight_effect":"default","highlight_accent_color":"","highlight_text_color":""},"blocks":{}},"rich_text_KUpdbD":{"type":"rich-text","name":"t:blocks.rich_text.name","settings":{"text":"<p>Jeg lærer frisører at skabe farver, der holder, med teknikker de kan bruge mandag morgen.<\/p>","content_width":"sm"},"blocks":{}}},"block_order":["subheading_WMNkXA","heading_YUNUJQ","rich_text_KUpdbD"],"name":"t:sections.image_with_text_overlay.name","settings":{"color_scheme":"","allow_transparent_header":true,"image_size":"auto","image":"shopify:\/\/shop_images\/sarah_ditliv_om_os_16_9.png","mobile_image":"shopify:\/\/shop_images\/sarah_ditliv_om_os_9_16.png","overlay_color":"#000000","overlay_opacity":20,"enable_sticky_content":false,"content_width":"sm","desktop_text_position":"sm:place-self-center","mobile_text_position":"place-self-center"}},"text_with_media_iPaM8q":{"type":"text-with-media","blocks":{"subheading_4bwnUC":{"type":"subheading","settings":{"text":"Historien","position":"top_left"}},"heading_gbE7HM":{"type":"heading","settings":{"text":"Fra stolen til platformen","heading_tag":"h1","position":"top_left","highlight_effect":"default","highlight_accent_color":"","highlight_text_color":""}},"richtext_LNUNJa":{"type":"richtext","settings":{"text":"<p>Jeg hedder Sarah Ditlev og driver Sarah Ditlev Studio i Silkeborg. [Jeg har arbejdet med farve i X år] og har brugt det meste af tiden på at finde ud af, hvorfor nogle farver holder flot i måneder, og andre falder sammen efter to uger.<\/p><p>Svaret ligger sjældent i produktet. Det ligger i placeringen, i forståelsen af hårets fald, og i de små valg undervejs, som ingen lærte os i skolen. Det er det, jeg underviser i. [Først fysisk, hos X og på scener som Icon Hair,] og nu også online, så du kan se hver folie igen og igen, uanset hvor du står.<\/p>","position":"bottom_left"}}},"block_order":["subheading_4bwnUC","heading_gbE7HM","richtext_LNUNJa"],"name":"t:sections.text_with_media.name","settings":{"color_scheme":"scheme-1","content_position":"start","content_percentage_width":50,"overlay_color":"#000000","overlay_opacity":20,"add_media_spacing":true,"autoplay_video":true,"primary_image":"shopify:\/\/shop_images\/sarah-ditlev-kursus.png","secondary_media_width":60,"secondary_media_mobile_width":60,"show_secondary_media_on_mobile":true,"secondary_media_alignment":"place-self-center","secondary_media_shape":"none"}},"steps_f7xCfd":{"type":"steps","blocks":{"step_qnBiEc":{"type":"step","settings":{"image_width":48,"heading":"Forstå hvorfor","heading_size":"h6","text":"<p>En teknik er ikke lært, før du ved hvorfor den virker. Så kan du rette til, når kunden ikke ligner modellen.<\/p>","button_text":"","button_link":"","button_style":"outline","button_open_in_new_tab":false}},"step_rUMdVP":{"type":"step","settings":{"image_width":48,"heading":"Detaljerne afgør det","heading_size":"h6","text":"<p>Forskellen på godt og fantastisk ligger i pakkens vinkel, mængden i vævningen og hvor din face frame stopper.<\/p>","button_text":"","button_link":"","button_style":"outline","button_open_in_new_tab":false}},"step_JtMibp":{"type":"step","settings":{"image_width":48,"heading":"Lavet til salonen","heading_size":"h6","text":"<p>Alt jeg underviser i skal kunne udføres på en almindelig kunde, på en almindelig dag, til en pris der giver mening.<\/p>","button_text":"","button_link":"","button_style":"outline","button_open_in_new_tab":false}}},"block_order":["step_qnBiEc","step_rUMdVP","step_JtMibp"],"name":"Steps","settings":{"color_scheme":"scheme-5","subheading":"","title":"Det tror jeg på","heading_tag":"h4","content":"","text_alignment":"left","columns_desktop":3,"show_numbers":false,"show_card_border":true,"add_vertical_spacing":true,"add_horizontal_spacing":true}},"text_with_media_bgDTL7":{"type":"text-with-media","blocks":{"subheading_79Bz6K":{"type":"subheading","settings":{"text":"Historien","position":"top_left"}},"heading_M4cBLQ":{"type":"heading","settings":{"text":"Filmet bag stolen, ikke i et studie","heading_tag":"h1","position":"top_left","highlight_effect":"default","highlight_accent_color":"","highlight_text_color":""}},"richtext_39WKtk":{"type":"richtext","settings":{"text":"<p>Jeg hedder Sarah Ditlev og driver Sarah Ditlev Studio i Silkeborg. [Jeg har arbejdet med farve i X år] og har brugt det meste af tiden på at finde ud af, hvorfor nogle farver holder flot i måneder, og andre falder sammen efter to uger.<\/p><p>Svaret ligger sjældent i produktet. Det ligger i placeringen, i forståelsen af hårets fald, og i de små valg undervejs, som ingen lærte os i skolen. Det er det, jeg underviser i. [Først fysisk, hos X og på scener som Icon Hair,] og nu også online, så du kan se hver folie igen og igen, uanset hvor du står.<\/p>","position":"bottom_left"}}},"block_order":["subheading_79Bz6K","heading_M4cBLQ","richtext_39WKtk"],"name":"t:sections.text_with_media.name","settings":{"color_scheme":"scheme-1","content_position":"end","content_percentage_width":50,"overlay_color":"#000000","overlay_opacity":20,"add_media_spacing":true,"autoplay_video":true,"primary_image":"shopify:\/\/shop_images\/sarah_ditliv_om_os_1_1.png","secondary_video":"shopify:\/\/files\/videos\/menu_om_os.mp4","secondary_media_width":60,"secondary_media_mobile_width":60,"show_secondary_media_on_mobile":true,"secondary_media_alignment":"place-self-center","secondary_media_shape":"none"}}},"order":["main","image_with_text_overlay_bXbybg","text_with_media_iPaM8q","steps_f7xCfd","text_with_media_bgDTL7"]}
+{
+  "order": [
+    "main",
+    "slideshow_k4FWzT",
+    "image_with_text_overlay_bXbybg",
+    "text_with_media_iPaM8q",
+    "text_with_media_bgDTL7",
+    "steps_f7xCfd"
+  ],
+  "sections": {
+    "image_with_text_overlay_bXbybg": {
+      "block_order": [
+        "subheading_WMNkXA",
+        "heading_YUNUJQ",
+        "rich_text_KUpdbD"
+      ],
+      "blocks": {
+        "heading_YUNUJQ": {
+          "blocks": {},
+          "settings": {
+            "heading_size": "h2",
+            "highlight_accent_color": "",
+            "highlight_effect": "default",
+            "highlight_text_color": "",
+            "html_tag": "p",
+            "indent": "none",
+            "text": "Frisør, farvespecialist og underviser"
+          },
+          "type": "heading"
+        },
+        "rich_text_KUpdbD": {
+          "blocks": {},
+          "name": "t:blocks.rich_text.name",
+          "settings": {
+            "content_width": "sm",
+            "text": "<p>Jeg lærer frisører at skabe farver, der holder, med teknikker de kan bruge mandag morgen.</p>"
+          },
+          "type": "rich-text"
+        },
+        "subheading_WMNkXA": {
+          "blocks": {},
+          "settings": {
+            "text": "OM SARAH"
+          },
+          "type": "subheading"
+        }
+      },
+      "disabled": true,
+      "name": "t:sections.image_with_text_overlay.name",
+      "settings": {
+        "allow_transparent_header": true,
+        "color_scheme": "",
+        "content_width": "sm",
+        "desktop_text_position": "sm:place-self-center",
+        "enable_sticky_content": false,
+        "image": "shopify://shop_images/sarah_ditliv_om_os_16_9.png",
+        "image_size": "auto",
+        "mobile_image": "shopify://shop_images/sarah_ditliv_om_os_9_16.png",
+        "mobile_text_position": "place-self-center",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "scroll_indicator_color_scheme": "",
+        "scroll_indicator_hide_mobile": false,
+        "scroll_indicator_offset": 50,
+        "scroll_indicator_size": 110,
+        "scroll_indicator_text": "Scroll ned",
+        "show_scroll_indicator": false
+      },
+      "type": "image-with-text-overlay"
+    },
+    "main": {
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "content_width": "md",
+        "show_title": true
+      },
+      "type": "main-page"
+    },
+    "slideshow_k4FWzT": {
+      "block_order": [
+        "slideshow_triple_image_slide_gKpBC3"
+      ],
+      "blocks": {
+        "slideshow-controls": {
+          "blocks": {},
+          "settings": {
+            "controls_color": "#ffffff",
+            "controls_style": "line"
+          },
+          "static": true,
+          "type": "_slideshow-controls"
+        },
+        "slideshow_triple_image_slide_gKpBC3": {
+          "block_order": [
+            "subheading_MkWx9C",
+            "heading_njXEk3",
+            "rich_text_neq749"
+          ],
+          "blocks": {
+            "heading_njXEk3": {
+              "blocks": {},
+              "settings": {
+                "heading_size": "h2",
+                "highlight_accent_color": "",
+                "highlight_effect": "default",
+                "highlight_text_color": "",
+                "html_tag": "p",
+                "indent": "none",
+                "text": "Frisør, farvespecialist og underviser"
+              },
+              "type": "heading"
+            },
+            "rich_text_neq749": {
+              "blocks": {},
+              "name": "t:blocks.rich_text.name",
+              "settings": {
+                "content_width": "sm",
+                "text": "<p>“Når du bliver ved med at udvikle dig, bliver mulighederne ved med at vokse.”</p>"
+              },
+              "type": "rich-text"
+            },
+            "subheading_MkWx9C": {
+              "blocks": {},
+              "settings": {
+                "text": "OM SARAH DITLEV"
+              },
+              "type": "subheading"
+            }
+          },
+          "name": "t:sections.slideshow.blocks.triple_image.name",
+          "settings": {
+            "color_scheme": "",
+            "content_max_width": 1000,
+            "desktop_content_position": "sm:place-self-center",
+            "gap": "none",
+            "image_1": "shopify://shop_images/IMG_4066.jpg",
+            "image_3": "shopify://shop_images/IMG_2894.heic",
+            "mobile_content_position": "place-self-center",
+            "mobile_image_source": "1",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "slide_link": ""
+          },
+          "type": "_slideshow-triple-image-slide"
+        }
+      },
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "allow_transparent_header": true,
+        "autoplay": true,
+        "background": "#5B4F47",
+        "cycle_speed": 6,
+        "image_size": "auto",
+        "pause_auto_rotate_on_hover": false,
+        "transition_type": "curtain"
+      },
+      "type": "slideshow"
+    },
+    "steps_f7xCfd": {
+      "block_order": [
+        "step_qnBiEc",
+        "step_rUMdVP",
+        "step_JtMibp"
+      ],
+      "blocks": {
+        "step_JtMibp": {
+          "settings": {
+            "button_link": "",
+            "button_open_in_new_tab": false,
+            "button_style": "outline",
+            "button_text": "",
+            "heading": "Forstå – ikke kopiér",
+            "heading_size": "h6",
+            "image_width": 48,
+            "text": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>"
+          },
+          "type": "step"
+        },
+        "step_qnBiEc": {
+          "settings": {
+            "button_link": "",
+            "button_open_in_new_tab": false,
+            "button_style": "outline",
+            "button_text": "",
+            "heading": "Forstå farven",
+            "heading_size": "h6",
+            "image_width": 48,
+            "text": "<p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p>"
+          },
+          "type": "step"
+        },
+        "step_rUMdVP": {
+          "settings": {
+            "button_link": "",
+            "button_open_in_new_tab": false,
+            "button_style": "outline",
+            "button_text": "",
+            "heading": "Fysiske kurser",
+            "heading_size": "h6",
+            "image_width": 48,
+            "text": "<p>Jeg elsker også de fysiske kurser. Det giver noget særligt at komme ud af salonen, møde frisører fra andre steder og mærke energien i et rum fyldt med inspiration. For mig er kombinationen af online læring og fysiske kurser den bedste måde at udvikle sig på.</p>"
+          },
+          "type": "step"
+        }
+      },
+      "name": "Steps",
+      "settings": {
+        "add_horizontal_spacing": true,
+        "add_vertical_spacing": true,
+        "color_scheme": "scheme-5",
+        "columns_desktop": 3,
+        "content": "",
+        "heading_tag": "h4",
+        "show_card_border": true,
+        "show_numbers": false,
+        "subheading": "",
+        "text_alignment": "left",
+        "title": "Det tror jeg på"
+      },
+      "type": "steps"
+    },
+    "text_with_media_bgDTL7": {
+      "block_order": [
+        "subheading_79Bz6K",
+        "heading_M4cBLQ",
+        "richtext_39WKtk"
+      ],
+      "blocks": {
+        "heading_M4cBLQ": {
+          "settings": {
+            "heading_tag": "h1",
+            "highlight_accent_color": "",
+            "highlight_effect": "default",
+            "highlight_text_color": "",
+            "position": "top_left",
+            "text": "Lær, når og hvor det passer dig"
+          },
+          "type": "heading"
+        },
+        "richtext_39WKtk": {
+          "settings": {
+            "position": "bottom_left",
+            "text": "<p>Jeg har længe tænkt over, hvordan det kan blive lettere at få ny læring ind i en travl hverdag. Det kan være svært at finde tid til at hive en hel dag ud af kalenderen, og derfor fik jeg idéen til en online undervisningsplatform, hvor du kan lære, når og hvor det passer dig.</p><p>Undervisningen er filmet, så du får følelsen af at være med på et fysisk kursus – men med friheden til at spole frem og tilbage, dele indholdet op i mindre bidder og se det, når du har et hul i kalenderen eller slapper af derhjemme.</p>"
+          },
+          "type": "richtext"
+        },
+        "subheading_79Bz6K": {
+          "settings": {
+            "position": "top_left",
+            "text": "Platformen"
+          },
+          "type": "subheading"
+        }
+      },
+      "name": "t:sections.text_with_media.name",
+      "settings": {
+        "add_media_spacing": true,
+        "autoplay_video": true,
+        "color_scheme": "scheme-1",
+        "content_percentage_width": 50,
+        "content_position": "end",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "primary_image": "shopify://shop_images/sarah_ditliv_om_os_1_1.png",
+        "secondary_media_alignment": "place-self-center",
+        "secondary_media_mobile_width": 60,
+        "secondary_media_shape": "none",
+        "secondary_media_width": 60,
+        "secondary_video": "shopify://files/videos/menu_om_os.mp4",
+        "show_secondary_media_on_mobile": true
+      },
+      "type": "text-with-media"
+    },
+    "text_with_media_iPaM8q": {
+      "block_order": [
+        "subheading_4bwnUC",
+        "heading_gbE7HM",
+        "richtext_LNUNJa"
+      ],
+      "blocks": {
+        "heading_gbE7HM": {
+          "settings": {
+            "heading_tag": "h1",
+            "highlight_accent_color": "",
+            "highlight_effect": "default",
+            "highlight_text_color": "",
+            "position": "top_left",
+            "text": "17 år i frisørbranchen"
+          },
+          "type": "heading"
+        },
+        "richtext_LNUNJa": {
+          "settings": {
+            "position": "bottom_left",
+            "text": "<p>Jeg hedder Sarah Ditlev, og til daglig driver jeg Sarah Ditlev Studio sammen med fire fantastiske piger. Jeg har arbejdet i frisørbranchen i 17 år og har gennem de seneste mange år specialiseret mig i farvebehandlinger primært udenlandsk. De seneste år har jeg også undervist andre frisører.</p><p>Jeg elsker at udvikle mig, fordybe mig i farver og finde nye måder at skabe endnu bedre resultater på – samtidig med at vi optimerer vores arbejde. Moden ændrer sig hurtigt, og sociale medier betyder, at kunderne hele tiden bliver inspireret og stiller nye krav. Derfor er det vigtigt, at vi som frisører bliver ved med at udvikle os og holde os fagligt skarpe. Og det synes jeg heldigvis også er noget af det sjove ved vores fag.</p>"
+          },
+          "type": "richtext"
+        },
+        "subheading_4bwnUC": {
+          "settings": {
+            "position": "top_left",
+            "text": "Om Sarah"
+          },
+          "type": "subheading"
+        }
+      },
+      "name": "t:sections.text_with_media.name",
+      "settings": {
+        "add_media_spacing": true,
+        "autoplay_video": true,
+        "color_scheme": "scheme-1",
+        "content_percentage_width": 50,
+        "content_position": "start",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "primary_image": "shopify://shop_images/sarah-ditlev-kursus.png",
+        "secondary_media_alignment": "place-self-center",
+        "secondary_media_mobile_width": 60,
+        "secondary_media_shape": "none",
+        "secondary_media_width": 60,
+        "show_secondary_media_on_mobile": true
+      },
+      "type": "text-with-media"
+    }
+  }
+}
