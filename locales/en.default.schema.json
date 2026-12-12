@@ -1213,7 +1213,25 @@
 "course_list": {
   "name": "Course list",
   "card_color_scheme": "Card color scheme",
-  "columns": "Columns (desktop)",
+  "media_color_scheme": "Image area color scheme",
+"media_color_scheme_info": "Background behind the image. Visible with transparent images or when Image fit is Contain.",
+"image_ratio": "Image ratio",
+"image_ratio_options": {
+  "auto": "Original",
+  "wide": "Wide (16:10)",
+  "video": "Landscape (16:9)",
+  "square": "Square (1:1)",
+  "portrait": "Portrait (4:5)",
+  "tall": "Tall (2:3)",
+  "vertical": "Vertical (9:16)"
+},
+"image_fit": "Image fit",
+"image_fit_info": "Contain shows the whole image on the color scheme background.",
+"image_fit_options": {
+  "cover": "Cover",
+  "contain": "Contain"
+},
+"columns": "Columns (desktop)",
   "header_category": "Section header",
   "card_category": "Course cards",
   "show_description": "Show description",
@@ -1243,6 +1261,9 @@
 "back_text": "Back button",
 "back_url": "Back button link",
 "back_url_info": "Page with the course overview. Links to the blog when empty.",
+"back_tag": "Back button tag",
+"back_tag_info": "When any post in the blog has this tag, the link below is used instead.",
+"back_url_tagged": "Back button link for tag",
       "lessons_label": "Lesson count label",
       "show_lesson_navigation": "Show previous/next lesson buttons",
       "previous_lesson_text": "Previous lesson button",
@@ -1744,6 +1765,13 @@
     },
     "media_blocks": {
       "name": "Media blocks",
+      "mobile_block_size": "Block size (mobile)",
+      "mobile_block_size_options": {
+        "same_as_desktop": "Same as desktop"
+      },
+      "expand_on_hover": "Expand block on hover",
+      "expand_on_hover_info": "Content is hidden until hover. Desktop with mouse only; on touch devices blocks keep their size and content stays visible.",
+      "expand_size": "Expanded block width",
       "content_category": "Content",
       "show_scrolling_title": "Show scrolling heading",
       "scrolling_title_separator": "Scrolling heading separator",

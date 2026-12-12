@@ -154,7 +154,19 @@
               {%- render 'button', content: section.settings.continue_text, href: next_lesson.url, stretch: true -%}
 
               {%- if section.settings.back_text != blank and section.settings.back_url != blank -%}
-                {%- render 'button', content: section.settings.back_text, href: section.settings.back_url, style: 'outline', stretch: true -%}
+                {%- liquid
+                  assign back_url = section.settings.back_url
+                  assign back_tag = section.settings.back_tag | strip | downcase
+
+                  if back_tag != blank and section.settings.back_url_tagged != blank
+                    assign blog_tags = blog.all_tags | join: ',' | downcase | split: ','
+
+                    if blog_tags contains back_tag
+                      assign back_url = section.settings.back_url_tagged
+                    endif
+                  endif
+                -%}
+                {%- render 'button', content: section.settings.back_text, href: back_url, style: 'outline', stretch: true -%}
               {%- endif -%}
 
               <div class="v-stack gap-3 text-sm">
@@ -470,6 +482,19 @@
       "id": "back_url",
       "label": "t:sections.main_article.back_url",
       "visible_if": "{{ section.settings.layout == 'course' and section.settings.back_text != blank }}"
+    },
+    {
+      "type": "text",
+      "id": "back_tag",
+      "label": "t:sections.main_article.back_tag",
+      "info": "t:sections.main_article.back_tag_info",
+      "visible_if": "{{ section.settings.layout == 'course' and section.settings.back_text != blank }}"
+    },
+    {
+      "type": "url",
+      "id": "back_url_tagged",
+      "label": "t:sections.main_article.back_url_tagged",
+      "visible_if": "{{ section.settings.layout == 'course' and section.settings.back_text != blank and section.settings.back_tag != blank }}"
     },
     {
       "type": "checkbox",

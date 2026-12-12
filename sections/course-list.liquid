@@ -1,8 +1,29 @@
 {{ 'course.css' | asset_url | stylesheet_tag }}
 
+{%- liquid
+  case section.settings.image_ratio
+    when 'square'
+      assign tile_ratio = '1 / 1'
+    when 'portrait'
+      assign tile_ratio = '4 / 5'
+    when 'tall'
+      assign tile_ratio = '2 / 3'
+    when 'video'
+      assign tile_ratio = '16 / 9'
+    when 'vertical'
+      assign tile_ratio = '9 / 16'
+    when 'auto'
+      assign tile_ratio = 'auto'
+    else
+      assign tile_ratio = '16 / 10'
+  endcase
+-%}
+
 <style>
   #shopify-section-{{ section.id }} .course-grid {
     --course-grid-columns-desktop: {{ section.settings.columns }};
+    --course-tile-ratio: {{ tile_ratio }};
+    --course-tile-fit: {{ section.settings.image_fit }};
   }
 </style>
 
@@ -51,7 +72,7 @@
           -%}
 
           <a href="{{ course.url | default: '#' }}" class="course-tile color-scheme color-scheme--{{ section.settings.card_color_scheme.id }} group" {{ block.shopify_attributes }}>
-            <div class="course-tile__media">
+                        <div class="course-tile__media color-scheme color-scheme--{{ section.settings.media_color_scheme.id }}">
               {%- if course_image != blank -%}
                 {{- course_image | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(max-width: 699px) 100vw, (max-width: 999px) 50vw, 33vw', widths: '300,400,500,600,800,1000,1200', class: 'course-tile__image zoom-image group-hover:zoom' -}}
               {%- else -%}
@@ -112,6 +133,67 @@
       "id": "card_color_scheme",
       "label": "t:sections.course_list.card_color_scheme",
       "default": "scheme-2"
+    },
+    {
+      "type": "color_scheme",
+      "id": "media_color_scheme",
+      "label": "t:sections.course_list.media_color_scheme",
+      "info": "t:sections.course_list.media_color_scheme_info",
+      "default": "scheme-2"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "label": "t:sections.course_list.image_ratio",
+      "options": [
+        {
+          "value": "auto",
+          "label": "t:sections.course_list.image_ratio_options.auto"
+        },
+        {
+          "value": "wide",
+          "label": "t:sections.course_list.image_ratio_options.wide"
+        },
+        {
+          "value": "video",
+          "label": "t:sections.course_list.image_ratio_options.video"
+        },
+        {
+          "value": "square",
+          "label": "t:sections.course_list.image_ratio_options.square"
+        },
+        {
+          "value": "portrait",
+          "label": "t:sections.course_list.image_ratio_options.portrait"
+        },
+        {
+          "value": "tall",
+          "label": "t:sections.course_list.image_ratio_options.tall"
+        },
+        {
+          "value": "vertical",
+          "label": "t:sections.course_list.image_ratio_options.vertical"
+        }
+      ],
+      "default": "wide"
+    },
+    {
+      "type": "select",
+      "id": "image_fit",
+      "label": "t:sections.course_list.image_fit",
+      "info": "t:sections.course_list.image_fit_info",
+      "options": [
+        {
+          "value": "cover",
+          "label": "t:sections.course_list.image_fit_options.cover"
+        },
+        {
+          "value": "contain",
+          "label": "t:sections.course_list.image_fit_options.contain"
+        }
+      ],
+      "default": "cover",
+      "visible_if": "{{ section.settings.image_ratio != 'auto' }}"
     },
     {
       "type": "range",

@@ -9831,6 +9831,15 @@ shopify-account {
 }
 
 @media screen and (min-width: 1000px) {
+  .md\:min-h-auto {
+    min-height: auto;
+  }
+
+  .content-box.md\:min-h-auto .content-box__background-media {
+    position: static;
+    inset: auto;
+  }
+
   .md\:min-h-screen {
     min-height: 100svh;
   }

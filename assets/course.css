@@ -228,11 +228,12 @@
 .course-tile__media {
   position: relative;
   overflow: hidden;
+  background: rgb(var(--background));
 }
 
 .course-tile__image {
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  aspect-ratio: var(--course-tile-ratio, 16 / 10);
+  object-fit: var(--course-tile-fit, cover);
   width: 100%;
   display: block;
 }
