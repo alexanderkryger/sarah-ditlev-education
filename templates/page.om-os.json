@@ -170,10 +170,10 @@
             "button_open_in_new_tab": false,
             "button_style": "outline",
             "button_text": "",
-            "heading": "Forstå – ikke kopiér",
+            "heading": "Nysgerrighed holder os skarpe og motiverede",
             "heading_size": "h6",
             "image_width": 48,
-            "text": "<p>Det handler nemlig ikke kun om at kopiere en teknik. Det handler om at forstå den, så du kan bruge din faglighed sikkert og skabe de resultater, dine kunder efterspørger.</p>"
+            "text": "<p>Når vi bliver ved med at lære nyt, udvikler vi os og mindsker risikoen for at brænde ud.</p>"
           },
           "type": "step"
         },
@@ -183,10 +183,10 @@
             "button_open_in_new_tab": false,
             "button_style": "outline",
             "button_text": "",
-            "heading": "Forstå farven",
+            "heading": "Forstå teknikken – ikke bare kopier den",
             "heading_size": "h6",
             "image_width": 48,
-            "text": "<p>Men hvad er en god teknik uden den rette forståelse for farven? Derfor underviser jeg også i teori, så du ikke kun lærer, hvordan en teknik udføres, men også hvorfor den virker og hvordan man skaber den helt perfekte farveopskrift.</p>"
+            "text": "<p>Når du forstår hvorfor, kan du tilpasse teknikkerne til hver enkelt kunde.</p>"
           },
           "type": "step"
         },
@@ -196,10 +196,10 @@
             "button_open_in_new_tab": false,
             "button_style": "outline",
             "button_text": "",
-            "heading": "Fysiske kurser",
+            "heading": "Farve handler om mere end en opskrift",
             "heading_size": "h6",
             "image_width": 48,
-            "text": "<p>Jeg elsker også de fysiske kurser. Det giver noget særligt at komme ud af salonen, møde frisører fra andre steder og mærke energien i et rum fyldt med inspiration. For mig er kombinationen af online læring og fysiske kurser den bedste måde at udvikle sig på.</p>"
+            "text": "<p>Når du forstår teorien bag, kan du træffe sikre valg og skabe farver, der passer til den enkelte kunde.</p>"
           },
           "type": "step"
         }
