@@ -31,6 +31,27 @@
       endcase
     endif
 
+    comment
+      If the selected video is empty, fall back to the first uploaded video.
+    endcomment
+
+    if mobile_video == blank
+      assign mobile_video = block.settings.video_1 | default: block.settings.video_2 | default: block.settings.video_3
+    endif
+
+    comment
+      Placeholders are only shown when no video is uploaded. Otherwise empty slots show the slide background color.
+    endcomment
+
+    assign has_any_video = false
+
+    if block.settings.video_1 != blank or block.settings.video_2 != blank or block.settings.video_3 != blank or block.settings.mobile_video != blank
+      assign has_any_video = true
+    endif
+
+    assign overlay_alpha = block.settings.overlay_opacity | divided_by: 100.0
+    assign overlay_style = '--overlay: ' | append: block.settings.overlay_color.rgb | append: ' / ' | append: overlay_alpha
+
     case block.settings.gap
       when 'small'
         assign gap_value = '.5rem'
@@ -44,7 +65,7 @@
   -%}
 
   <div class="content-box triple-video-slide {% if section.settings.image_size == 'auto' %}triple-video-slide--auto{% endif %} min-h-{{ section.settings.image_size }}">
-    <div class="content-box__background-media with-overlay" style="--overlay: {{ block.settings.overlay_color.rgb }} / {{ block.settings.overlay_opacity | divided_by: 100.0 }}">
+    <div class="content-box__background-media">
       <div class="triple-video" style="--triple-video-gap: {{ gap_value }}">
         {%- for index in (1..3) -%}
           {%- liquid
@@ -58,16 +79,20 @@
             endcase
           -%}
 
-          <div class="triple-video__item triple-video__item--desktop">
-            {%- if item_video != blank -%}
+          {%- if item_video != blank -%}
+            <div class="triple-video__item triple-video__item--desktop with-overlay" style="{{ overlay_style }}">
               {%- render 'media', media: item_video, playsinline: true, autoplay: false, loop: loop_video, muted: true, controls: false, preload: is_first, show_play_button: false -%}
-            {%- else -%}
+            </div>
+          {%- elsif has_any_video -%}
+            <div class="triple-video__item triple-video__item--desktop triple-video__item--empty"></div>
+          {%- else -%}
+            <div class="triple-video__item triple-video__item--desktop with-overlay" style="{{ overlay_style }}">
               {{- 'hero-apparel-' | append: index | placeholder_svg_tag: 'size-full' -}}
-            {%- endif -%}
-          </div>
+            </div>
+          {%- endif -%}
         {%- endfor -%}
 
-        <div class="triple-video__item triple-video__item--mobile">
+        <div class="triple-video__item triple-video__item--mobile with-overlay" style="{{ overlay_style }}">
           {%- if mobile_video != blank -%}
             {%- render 'media', media: mobile_video, playsinline: true, autoplay: false, loop: loop_video, muted: true, controls: false, preload: is_first, show_play_button: false -%}
           {%- else -%}

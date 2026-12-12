@@ -2092,7 +2092,7 @@
         },
         "triple_video": {
           "name": "3x video",
-          "info": "Three vertical (9:16) videos side by side on desktop. One of them is shown on mobile.",
+          "info": "Three vertical (9:16) videos side by side on desktop. One of them is shown on mobile. Empty slots show the slide's color scheme background.",
           "video_1": "Video 1",
           "video_2": "Video 2",
           "video_3": "Video 3",
@@ -2103,6 +2103,20 @@
           "mobile_category": "Mobile",
           "mobile_video_source": "Video shown on mobile",
           "mobile_video_info": "Optional. Overrides the selection above with a separate upload."
+        },
+        "triple_image": {
+          "name": "3x images",
+          "info": "Three vertical (9:16) images side by side on desktop. One of them is shown on mobile. Empty slots show the slide's color scheme background.",
+          "image_1": "Image 1",
+          "image_2": "Image 2",
+          "image_3": "Image 3",
+          "gap": "Gap between images",
+          "gap_options": {
+            "none": "None"
+          },
+          "mobile_category": "Mobile",
+          "mobile_image_source": "Image shown on mobile",
+          "mobile_image_info": "Optional. Overrides the selection above with a separate upload."
         }
       }
     },
