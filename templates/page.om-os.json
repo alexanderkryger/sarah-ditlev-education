@@ -229,25 +229,25 @@
       "blocks": {
         "heading_M4cBLQ": {
           "settings": {
-            "heading_tag": "h1",
+            "heading_tag": "h3",
             "highlight_accent_color": "",
             "highlight_effect": "default",
             "highlight_text_color": "",
-            "position": "top_left",
+            "position": "middle_left",
             "text": "Lær, når og hvor det passer dig"
           },
           "type": "heading"
         },
         "richtext_39WKtk": {
           "settings": {
-            "position": "bottom_left",
+            "position": "middle_left",
             "text": "<p>Jeg har længe tænkt over, hvordan det kan blive lettere at få ny læring ind i en travl hverdag. Det kan være svært at finde tid til at hive en hel dag ud af kalenderen, og derfor fik jeg idéen til en online undervisningsplatform, hvor du kan lære, når og hvor det passer dig.</p><p>Undervisningen er filmet, så du får følelsen af at være med på et fysisk kursus – men med friheden til at spole frem og tilbage, dele indholdet op i mindre bidder og se det, når du har et hul i kalenderen eller slapper af derhjemme.</p>"
           },
           "type": "richtext"
         },
         "subheading_79Bz6K": {
           "settings": {
-            "position": "top_left",
+            "position": "middle_left",
             "text": "Platformen"
           },
           "type": "subheading"
@@ -281,25 +281,25 @@
       "blocks": {
         "heading_gbE7HM": {
           "settings": {
-            "heading_tag": "h1",
+            "heading_tag": "h3",
             "highlight_accent_color": "",
             "highlight_effect": "default",
             "highlight_text_color": "",
-            "position": "top_left",
+            "position": "middle_left",
             "text": "17 år i frisørbranchen"
           },
           "type": "heading"
         },
         "richtext_LNUNJa": {
           "settings": {
-            "position": "bottom_left",
+            "position": "middle_left",
             "text": "<p>Jeg hedder Sarah Ditlev, og til daglig driver jeg Sarah Ditlev Studio sammen med fire fantastiske piger. Jeg har arbejdet i frisørbranchen i 17 år og har gennem de seneste mange år specialiseret mig i farvebehandlinger primært udenlandsk. De seneste år har jeg også undervist andre frisører.</p><p>Jeg elsker at udvikle mig, fordybe mig i farver og finde nye måder at skabe endnu bedre resultater på – samtidig med at vi optimerer vores arbejde. Moden ændrer sig hurtigt, og sociale medier betyder, at kunderne hele tiden bliver inspireret og stiller nye krav. Derfor er det vigtigt, at vi som frisører bliver ved med at udvikle os og holde os fagligt skarpe. Og det synes jeg heldigvis også er noget af det sjove ved vores fag.</p>"
           },
           "type": "richtext"
         },
         "subheading_4bwnUC": {
           "settings": {
-            "position": "top_left",
+            "position": "middle_left",
             "text": "Om Sarah"
           },
           "type": "subheading"
