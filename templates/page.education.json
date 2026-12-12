@@ -135,19 +135,22 @@
         "course_rTpPQ9": {
           "type": "course",
           "settings": {
-            "blog": "lived-in-blonde-med-dybde"
+            "blog": "lived-in-blonde-med-dybde",
+            "image": "shopify://shop_images/Modul_10_1.heic"
           }
         },
         "course_TLMHLr": {
           "type": "course",
           "settings": {
-            "blog": "minimal-bronde-placering"
+            "blog": "minimal-bronde-placering",
+            "image": "shopify://shop_images/modul-11-minimal-bronde-placering-thumbnail.jpg"
           }
         },
         "course_FiYVmP": {
           "type": "course",
           "settings": {
-            "blog": "fra-reflekser-til-lived-in"
+            "blog": "fra-reflekser-til-lived-in",
+            "image": "shopify://shop_images/modul-12-fra-reflekser-til-lived-in-thumbnail.jpg"
           }
         },
         "course_zNLnfq": {
