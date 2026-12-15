@@ -417,7 +417,7 @@
           "type": "item",
           "settings": {
             "logo_width": 112,
-            "author": "Tina Andersen",
+            "author": "Tina Andersen, Cosmo Coiffure",
             "content": "<em>Allerede dagen efter tog jeg de første teknikker i brug. Jeg er blevet hurtigere, mere sikker og har mange flere færdigheder, jeg kan blande på kryds og tværs.</em>"
           }
         },
@@ -425,7 +425,7 @@
           "type": "item",
           "settings": {
             "logo_width": 120,
-            "author": "Camilla Storgaard",
+            "author": "Camilla Storgaard, NAILIT",
             "content": "<em>Da jeg står alene i min salon, betyder det meget at have et sted, hvor jeg kan hente inspiration og udvikle mig fagligt. Det passer perfekt ind i en travl hverdag.</em>"
           }
         },
@@ -444,17 +444,35 @@
             "author": "Julie Odgaard",
             "content": "<em>Sarah forklarer teknikkerne på en måde, der er nem at forstå og tage med i praksis. Jeg har fået en helt ny forståelse for farveuniverset, som jeg allerede har stor glæde af.</em>"
           }
+        },
+        "item_amalie": {
+          "type": "item",
+          "settings": {
+            "logo_width": 120,
+            "author": "Amalie Nielsen, Haarfin",
+            "content": "<em>Jeg har fået svar på så mange ting, jeg tidligere har stået i salonen og været usikker på. Det har givet mig mere faglig viden, inspiration og ikke mindst selvtillid i mit arbejde med farver.</em>"
+          }
+        },
+        "item_natasja": {
+          "type": "item",
+          "settings": {
+            "logo_width": 120,
+            "author": "Natasja Lundorff, Natasja Lundorff Hair",
+            "content": "<em>Sarah er super dygtig til at videreformidle teknikkerne, så de er lette at forstå – og så man selv nemt kan sammensætte de forskellige teknikker i salonen.</em>"
+          }
         }
       },
       "block_order": [
         "item-1",
         "item-2",
         "item-3",
-        "item_gyRUUh"
+        "item_gyRUUh",
+        "item_amalie",
+        "item_natasja"
       ],
       "settings": {
         "color_scheme": "scheme-1",
-        "title": "Kundeanmeldelser",
+        "title": "Brugeranmeldelser",
         "use_arrows_navigation": false,
         "show_quotation_mark": true,
         "quotation_tag": "h4",
