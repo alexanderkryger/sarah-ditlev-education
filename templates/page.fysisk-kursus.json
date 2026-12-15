@@ -41,9 +41,9 @@
       "settings": {
         "color_scheme": "",
         "allow_transparent_header": true,
-        "image_size": "auto",
-        "image": "shopify://shop_images/sarah_ditliv_kursus_16_9.png",
-        "mobile_image": "shopify://shop_images/sarah_ditliv_kursus_9_16.heic",
+        "image_size": "fill",
+        "image": "shopify://shop_images/sarah_ditliv_kursus_1_1.png",
+        "mobile_image": "shopify://shop_images/sarah_ditliv_kursus_1_1.png",
         "overlay_color": "#000000",
         "overlay_opacity": 20,
         "enable_sticky_content": false,
@@ -136,14 +136,14 @@
       "name": "t:sections.specifications.name",
       "settings": {
         "color_scheme": "scheme-5",
-        "image": "shopify://shop_images/sarah_ditliv_kursus_1_1.png",
+        "image": "shopify://shop_images/ditlev-og-mira.png",
         "layout": "split",
         "add_image_spacing": true,
         "image_position": "start",
         "subheading": "Fysisk kursus",
         "title": "Det tilbyder vi",
         "heading_size": "h3",
-        "content": "<p>Fysiske kurser med farvespecialisterne Sarah Ditlev og Mira Friis, tilpasset jer.</p>",
+        "content": "<p>Fysiske kurser med farvespecialisterne Sarah Ditlev og/eller Mira Friis, tilpasset jer.</p>",
         "collapse_attributes": true,
         "show_attribute_icon_on_top": false,
         "uppercase_attribute_title": true
@@ -213,7 +213,7 @@
       ],
       "name": "Steps",
       "settings": {
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-7",
         "subheading": "",
         "title": "Sådan foregår det",
         "heading_tag": "h4",
@@ -286,6 +286,7 @@
         "attribute_hxh6QR",
         "attribute_fanV7Y"
       ],
+      "disabled": true,
       "name": "t:sections.specifications.name",
       "settings": {
         "color_scheme": "scheme-5",
@@ -300,8 +301,7 @@
         "collapse_attributes": true,
         "show_attribute_icon_on_top": false,
         "uppercase_attribute_title": true
-      },
-      "disabled": true
+      }
     },
     "sticky_button_ypPkEL": {
       "type": "sticky-button",
