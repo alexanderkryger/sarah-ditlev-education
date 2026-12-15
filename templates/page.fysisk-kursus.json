@@ -64,8 +64,8 @@
         "heading_9YikbG": {
           "type": "heading",
           "settings": {
-            "text": "En dag for hele salonen?",
-            "heading_tag": "h1",
+            "text": "En dag for hele salonen eller 1:1-undervisning?",
+            "heading_tag": "h2",
             "html_tag": "p",
             "indent": "none",
             "highlight_effect": "default",
