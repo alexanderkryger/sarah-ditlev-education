@@ -1,1 +1,115 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"color_scheme":"","show_title":true,"content_width":"md"}},"image_with_text_overlay_cAFgk7":{"type":"image-with-text-overlay","blocks":{"subheading_QfPCmx":{"type":"subheading","settings":{"text":"Teorimodul"},"blocks":{}},"heading_CPXiGb":{"type":"heading","settings":{"text":"Velkommen bag stolen","heading_size":"h3","html_tag":"p","indent":"none","highlight_effect":"none","highlight_accent_color":"","highlight_text_color":""},"blocks":{}},"rich_text_6MxyYB":{"type":"rich-text","settings":{"text":"<p>Vælg et modul, tryk play, og tag teknikken med til din næste kunde.<\/p>","content_width":"sm"},"blocks":{}}},"block_order":["subheading_QfPCmx","heading_CPXiGb","rich_text_6MxyYB"],"name":"t:sections.image_with_text_overlay.name","settings":{"color_scheme":"","allow_transparent_header":true,"image_size":"auto","image":"shopify:\/\/shop_images\/brun_baggrund_desktop.png","mobile_image":"shopify:\/\/shop_images\/brun_baggrund_mobile.png","overlay_color":"#000000","overlay_opacity":20,"enable_sticky_content":false,"content_width":"md","desktop_text_position":"sm:place-self-center","mobile_text_position":"place-self-center","show_scroll_indicator":true,"scroll_indicator_text":"Se moduler","scroll_indicator_color_scheme":"scheme-3","scroll_indicator_size":110,"scroll_indicator_offset":90,"scroll_indicator_hide_mobile":true}},"course_list_nUPUwC":{"type":"course-list","blocks":{"course_HxAWhV":{"type":"course","settings":{"blog":"grundviden-som-farvespecialist"}},"course_69tX7p":{"type":"course","settings":{"blog":"tanker-bag-farveblandninger"}}},"block_order":["course_HxAWhV","course_69tX7p"],"name":"t:sections.course_list.name","settings":{"color_scheme":"","card_color_scheme":"","media_color_scheme":"scheme-5","image_ratio":"square","image_fit":"cover","columns":3,"subheading":"","title":"","heading_tag":"h3","content":"","text_alignment":"center","split_title":true,"show_description":true,"description_length":200,"lessons_label":"lektioner"}}},"order":["main","image_with_text_overlay_cAFgk7","course_list_nUPUwC"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "show_title": true,
+        "content_width": "md"
+      }
+    },
+    "image_with_text_overlay_cAFgk7": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_QfPCmx": {
+          "type": "subheading",
+          "settings": {
+            "text": "Teorimodul"
+          },
+          "blocks": {}
+        },
+        "heading_CPXiGb": {
+          "type": "heading",
+          "settings": {
+            "text": "Velkommen bag stolen",
+            "heading_size": "h3",
+            "html_tag": "p",
+            "indent": "none",
+            "highlight_effect": "none",
+            "highlight_accent_color": "",
+            "highlight_text_color": ""
+          },
+          "blocks": {}
+        },
+        "rich_text_6MxyYB": {
+          "type": "rich-text",
+          "settings": {
+            "text": "<p>Vælg et modul, tryk play, og tag læringen med dig til endnu mere sikre og smukke farveringer.</p>",
+            "content_width": "sm"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_QfPCmx",
+        "heading_CPXiGb",
+        "rich_text_6MxyYB"
+      ],
+      "name": "t:sections.image_with_text_overlay.name",
+      "settings": {
+        "color_scheme": "",
+        "allow_transparent_header": true,
+        "image_size": "auto",
+        "image": "shopify://shop_images/brun_baggrund_desktop.png",
+        "mobile_image": "shopify://shop_images/brun_baggrund_mobile.png",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20,
+        "enable_sticky_content": false,
+        "content_width": "md",
+        "desktop_text_position": "sm:place-self-center",
+        "mobile_text_position": "place-self-center",
+        "show_scroll_indicator": true,
+        "scroll_indicator_text": "Se moduler",
+        "scroll_indicator_color_scheme": "scheme-3",
+        "scroll_indicator_size": 110,
+        "scroll_indicator_offset": 90,
+        "scroll_indicator_hide_mobile": true
+      }
+    },
+    "course_list_nUPUwC": {
+      "type": "course-list",
+      "blocks": {
+        "course_HxAWhV": {
+          "type": "course",
+          "settings": {
+            "blog": "grundviden-som-farvespecialist"
+          }
+        },
+        "course_69tX7p": {
+          "type": "course",
+          "settings": {
+            "blog": "tanker-bag-farveblandninger"
+          }
+        }
+      },
+      "block_order": [
+        "course_HxAWhV",
+        "course_69tX7p"
+      ],
+      "name": "t:sections.course_list.name",
+      "settings": {
+        "color_scheme": "",
+        "card_color_scheme": "",
+        "media_color_scheme": "scheme-5",
+        "image_ratio": "square",
+        "image_fit": "cover",
+        "columns": 3,
+        "subheading": "",
+        "title": "",
+        "heading_tag": "h3",
+        "content": "",
+        "text_alignment": "center",
+        "split_title": true,
+        "show_description": true,
+        "description_length": 200,
+        "lessons_label": "lektioner"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_cAFgk7",
+    "course_list_nUPUwC"
+  ]
+}
