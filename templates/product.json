@@ -80,7 +80,8 @@
             "placeholder": "Skriv CVR nummer her",
             "checkbox_value": "Yes",
             "select_values": "Value 1,Value 2,Value 3"
-          }
+          },
+          "disabled": true
         },
         "buy_buttons": {
           "type": "buy_buttons",
